@@ -1,0 +1,10 @@
+# .gitignore
+.env*
+*.log
+Logs/
+__pycache__/
+*.pyc
+*.zip
+*.ps1
+*.csv
+*.json

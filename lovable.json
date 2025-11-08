@@ -1,0 +1,8 @@
+{
+  "build": "none",
+  "domain": "studentathlete.lovable.dev",
+  "framework": "static",
+  "description": "Interactive handbook and affiliate guide for student-athletes",
+  "name": "Student-Athlete Handbook",
+  "outputDir": "./"
+}
